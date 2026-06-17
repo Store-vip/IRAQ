@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>VIP Profile | IRAQ ‹ Hs</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Mesmerizing Animated Background -->
+  <div class="bg-animated">
+    <div class="bg-gradient"></div>
+    <div class="stars" id="stars-container"></div>
+  </div>
+
+  <div class="app-container">
+    
+    <!-- Top Banner & Avatar -->
+    <div class="profile-header">
+      <div class="banner">
+        <div class="iraq-flag">
+          <div class="stripe red"></div>
+          <div class="stripe white"><span class="takbeer">الله أكبر</span></div>
+          <div class="stripe black"></div>
+        </div>
+        <div class="banner-text-overlay">IRAQ</div>
+      </div>
+      
+      <div class="avatar-wrapper">
+        <div class="avatar-glow"></div>
+        <div class="avatar-ring-spin"></div>
+        <svg class="crown" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 55 L20 25 L35 45 L60 15 L85 45 L100 25 L110 55 Z" fill="url(#gold-grad)" stroke="#fff" stroke-width="1.5"/>
+          <rect x="8" y="55" width="104" height="12" rx="2" fill="url(#gold-grad)"/>
+          <circle cx="60" cy="12" r="6" fill="#fff" filter="drop-shadow(0 0 5px #fff)"/>
+          <defs>
+            <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffd700"/>
+              <stop offset="50%" stop-color="#ffaa00"/>
+              <stop offset="100%" stop-color="#d4af37"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <video id="profile-vid" class="avatar-img" src="IMG_0829.MP4" autoplay loop muted playsinline style="object-fit: cover;"></video>
+      </div>
+    </div>
+
+    <!-- Info Section -->
+    <div class="info-section">
+      <h1 class="profile-name" id="profile-name">IRAQ ‹ Hs</h1>
+      <div class="id-badge" id="profile-id">ID: IQ01ID <span class="copy-icon">📋</span></div>
+      
+      <!-- Stats Badges -->
+      <div class="badges-row">
+        <span class="badge blue">♂ 22</span>
+        <span class="badge gold">VIP 10</span>
+        <span class="badge purple">💎 73</span>
+        <span class="badge orange">❤️ 15</span>
+      </div>
+
+      <p class="profile-bio" id="profile-bio">أُصِبت فِي حَرَم الغَباءُ ذَكَاءً 💭 .</p>
+    </div>
+
+    <!-- Agency/Room Banner -->
+    <div class="room-banner">
+      <div class="room-icon">
+        <span class="room-icon-text">الأكابر</span>
+      </div>
+      <div class="room-details">
+        <h3 class="room-title">هو يحتفل <span>📊</span></h3>
+        <p class="room-name" id="agency-name">مجلس الأكابر ᴴ ˢ</p>
+      </div>
+      <button class="join-btn">انضم</button>
+    </div>
+
+    <!-- Premium Cards (Noble & VIP) -->
+    <div class="section-title">الإنجاز</div>
+    <div class="premium-cards">
+      <div class="premium-card noble-card">
+        <div class="card-icon noble-icon">🦅</div>
+        <div class="card-text">
+          <h4>Noble</h4>
+          <p>Noble0</p>
+        </div>
+      </div>
+      <div class="premium-card vip-card">
+        <div class="card-icon vip-icon">👑</div>
+        <div class="card-text">
+          <h4>VIP</h4>
+          <p>VIP Lv10</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Voting Section -->
+    <div class="vote-section">
+      <div class="vote-display">
+        <span class="fire-icon">🔥</span>
+        <span id="vote-count" class="vote-number">1,450</span>
+        <span class="vote-label">أصوات الإعجاب</span>
+      </div>
+      <button id="vote-btn" class="vote-btn pulse-anim">
+        <span class="btn-icon">💝</span> إرسال دعم للحساب
+      </button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
